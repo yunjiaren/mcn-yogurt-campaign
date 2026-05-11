@@ -1,0 +1,20 @@
+# 环境变量（含API密钥）
+.env
+.env.example
+feishu/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 截图
+feishu/screenshots/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# Claude Code 本地配置
+.claude/
